@@ -2,11 +2,11 @@
 
 # Helper for Kirby
 
-Work on your Kirby site in the IDE: page folders, blueprint fields, plugins, and images. One-time purchase, no subscription. Also a media gallery, a PHP server preview, and one-click plugin install. No AI.
+Pay once, no subscription: image tools, plugin install, and blueprint field forms for your Kirby site. Also a media gallery, a PHP server preview, and one-click plugin install.
 
 ![Helper for Kirby](docs/images/01-overview.png)
 
-Helper for Kirby has no AI and no subscription. It works offline. The addon list falls back to a built-in list, and addon install needs Composer.
+Helper for Kirby has no subscription. It works offline. The addon list falls back to a built-in list, and addon install needs Composer.
 
 This repository takes issues only. It holds no source code. The plugin is a paid plugin from [AIVory](https://aivory.net).
 
