@@ -88,9 +88,6 @@ We are a young plugin. Bug reports and ideas are welcome.
 
 Videos are not published yet.
 
-## Kronk CMS Manager
-
-Need every static site generator and AI features? See [Kronk CMS Manager](https://plugins.jetbrains.com/plugin/29886-kronk-cms-manager).
 
 ## License
 
