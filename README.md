@@ -82,7 +82,7 @@ We are a young plugin. Bug reports and ideas are welcome.
 
 ## Documentation
 
-- [Tutorials](https://plugins.jetbrains.com/plugin/index?xmlId=net.aivory.helper.kirby): open the Tutorials tab on the Marketplace page
+- [Tutorials](https://plugins.jetbrains.com/plugin/37138-helper-for-kirby/tutorials) on the Marketplace
 
 ## Videos
 
