@@ -41,33 +41,29 @@ The plugin also adds a Kirby Server run configuration (`php -S localhost:8000 ki
 
 ## Screenshots
 
-**Kirby Fields editor**
+**Edit fields in Kirby Fields**
 
-![Kirby Fields editor](docs/images/02-front-matter.png)
+![Edit fields in Kirby Fields](docs/images/02-front-matter.png)
 
-**Page Layout**
+**Optimize, generate sizes, convert to WebP**
 
-![Page Layout](docs/images/03-page-layout.png)
+![Optimize, generate sizes, convert to WebP](docs/images/06-images.png)
 
-**Addons**
+**Audit speed, SEO and accessibility**
 
-![Addons](docs/images/04-addons.png)
+![Audit speed, SEO and accessibility](docs/images/07-quality.png)
 
-**Deploy**
+**Sketch a page, copy the ASCII wireframe**
 
-![Deploy](docs/images/05-deploy.png)
+![Sketch a page, copy the ASCII wireframe](docs/images/03-page-layout.png)
 
-**Images**
+**Install and remove Kirby plugins**
 
-![Images](docs/images/06-images.png)
+![Install and remove Kirby plugins](docs/images/04-addons.png)
 
-**Quality audit**
+**Deploy to Netlify, Vercel or GitHub Actions**
 
-![Quality audit](docs/images/07-quality.png)
-
-**Welcome at the first start**
-
-![Welcome at the first start](docs/images/08-welcome.png)
+![Deploy to Netlify, Vercel or GitHub Actions](docs/images/05-deploy.png)
 
 ## Price
 
